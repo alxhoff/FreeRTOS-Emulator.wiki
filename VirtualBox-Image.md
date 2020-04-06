@@ -22,6 +22,7 @@ You can get the VM here: TODO
 - As lightweight as the toolchain allows.
 - Login should happen automatically but if you require f.e. a SSH connection the default password for the user `rtos-sim` is `rtos-sim`  :wink:
 - Beside a few shortcuts to commonly used software you will find two scripts called `ZOOM` and `RESET` on the Guests Desktop. While `ZOOM` sets the screen resolution to 800x600 and hides the taskbar for a sort of "presentation mode", `RESET` should restore the configuration to the one recommended by VirtualBox (depending on the current window size). The scripts are automatically called when launching the emulator via a remote connection[Remote Connection](Remote-Toolchain) so you can ignore them or use them to play a scaled up version of your game.
+- You will realize that there is a modded shell enabled by default in the Terminal windows. It is called `fish` and you can [read more about it](https://fishshell.com) if you are interested.
 
 ## (Optional) Configuration
 - Customize Number of CPUs/Amount of RAM to your needs.
