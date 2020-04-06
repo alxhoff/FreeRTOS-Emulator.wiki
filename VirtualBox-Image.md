@@ -1,5 +1,5 @@
 ## Download Link
-You can get the VM here: TODO
+You can get the VM here: **(LINK WILL BE AVAILABLE AT THE START OF THE SEMESTER)**
 
 ## Prerequisites
 - Install VirtualBox (https://www.virtualbox.org/wiki/Downloads)
