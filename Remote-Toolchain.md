@@ -3,15 +3,27 @@
 2 options are available if you do not want to gun the Emulator locally.
 
 ### VM-based approach 
+As a prerequisite you have to install VirtualBox which is a virtualization tool and can be downloaded here (or via `apt-get` on Debian based systems): https://www.virtualbox.org/wiki/Downloads
+
 Use the same image as the recommended one for the local setup (LINK) and import it into VirtualBox. Before booting the machine, you have to do a small change in the Host Network Section VirtualBox of the Settings. You should find it here:
 - Windows: **TODO**
 - Ubuntu: **TODO**
 - MacOS: `Menu Bar -> File -> Host Network Manager -> vboxnet -> DHCP Server`
 
-Make sure to disable the DHCP Server for the Network vboxnet1 to enable static IP configuration inside the virtual machine. From now on, you just have to keep an instance of the VM running. No interaction with the OS should be required except sending inputs to the running Emulator and observing the results.
+Make sure to disable the DHCP Server for the Network *vboxnet1* to enable static IP configuration inside the virtual machine. From now on, you just have to keep an instance of the VM running. No interaction with the OS should be required except sending inputs to the running Emulator and observing the results.
 
 You may want to use the Desktop Shortcut called `ZOOM` as explained with the [VirtualBox Image](VirtualBox-Image) to have a scaled look at the Emulator Window.
 After you‘re done, shut down the system either with the VirtualBox controls or using the menu in the rightmost corner of the taskbar.
+
+**Notes:**
+- If a Host-only network called *vboxnet1* does not exists for whatever reason, please create it as follows:
+  ```
+  IPv4 Address: 192.168.57.1
+  IPv4 Network Mask: 255.255.255.0
+  IPv6 Address: 
+  IPv6 Network Mask: 0
+  ```
+- To make use of the features provided by the pre-installed VirtualBox guest additions, you might have to install the *Oracle VM VirtualBox Extension Pack* on your computer, which can be downloaded here: https://www.virtualbox.org/wiki/Downloads
 
 ### Container-based approach
 To setup the toolchain on your OS, please follow the following instructions: **TODO**
@@ -39,7 +51,7 @@ At the moment, it is not possible to have a look at the SYSOUT of the running ex
 ## Typical Problems:
 In the future workarounds and fixes for typically issues with the remote development setup should be listed here.
 - IP Configuration
-- SMB Share
+- SMB Share (not ___?)
 - SSH Connection 
 - Screen Resolution
 - Debugging
@@ -48,7 +60,7 @@ In the future workarounds and fixes for typically issues with the remote develop
 - CMake
 - Hanging Session
 - Keyboard Layout
-- Files not in Sync
+- Files not in Sync, Docker Building an old project: `make down; make`
 - Many Containers running -> Bad performance: Shut down containers
 - Docker not running!
 - ...
