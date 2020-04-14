@@ -26,5 +26,5 @@ You can get the VM here: **(LINK WILL BE AVAILABLE AT THE START OF THE SEMESTER)
 
 ## (Optional) Configuration
 - Customize Number of CPUs/Amount of RAM to your needs.
-- For accessing the VM (Guest) from your local machine (f. e. when performing remove Development via VSCode) a "Host-only Network“ is established. As the a static IP address should be used you have to disable the DHCP Server (TDO: LINK to explanations per OS) for **vboxnet1** inside the VirtualBox Settings. After this you can reach the VM via `192.168.57.106`. (See https://gist.github.com/pjdietz/5768124 for details about static IP in Host-Only Networks)
+- For accessing the VM (Guest) from your local machine (f. e. when performing remote Development via VSCode) a "Host-only Network“ is established. As the a static IP address should be used you have to disable the DHCP Server (TDO: LINK to explanations per OS) for **vboxnet1** inside the VirtualBox Settings. After this you can reach the VM via `192.168.57.106`. (See https://gist.github.com/pjdietz/5768124 for details about static IP in Host-Only Networks)
 - The default keyboard layout inside the prepared VM should be "Englisch (US)", but you can it to "German (QWERTZ)" easily by clicking the flag icon in right part of the task bar. You can also add other layouts if required, by launching the panel's settings via da right click.
