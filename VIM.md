@@ -1,4 +1,3 @@
-TODO: VIM
 ![Vim usage screenshot](https://raw.githubusercontent.com/alxhoff/FreeRTOS-Emulator/master/.img/vim_usage.png)
 ## YouCompleteMe Integration
 
