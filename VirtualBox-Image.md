@@ -6,7 +6,12 @@ You can get the VM here: **(LINK WILL BE AVAILABLE AT THE START OF THE SEMESTER)
 
 ## Importing
 - You have to unzip the archive which is about 2 GB big.
-- Double click the file with the extension `.vbox`. Virtual Box should load up automatically.
+- Double click the file with the extension `.vbox`. VirtualBox should load up automatically.
+  - If for some reason VirtualBox does not automatically open you will have to import it manually.
+  - Do **NOT** use `file->import appliance` as the VM was not exported to OVF format as this does not compress as well
+  - To "import" the VM go to the `machine` menu and select `machine->add`, navigate to the and select the `.vbox` file. Done.
+  - If when starting the VM VirtualBox complains about the network interfaces, select `Change Network Settings` then change `Attached to:` to `NAT`. If you need, for example, a static IP, googling this should return a lot of hits.
+  - You might get a "`Failed to do...`" error on the first boot. This is usually the result of a metadata missmatch and should be automatically resolved after the first boot.
 
 ## Initial Steps
 - While the required software and libraries and also the recommended IDE (VSCode) is preinstalled in the image, the Codebase for the Emulator still has to be downloaded by you. Create a working directory like `src`, `git` or `workspace` inside the home directory (`~`) and clone your fork of https://github.com/alxhoff/FreeRTOS-Emulator.git to a subdirectory.
