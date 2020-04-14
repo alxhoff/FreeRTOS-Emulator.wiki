@@ -1,6 +1,6 @@
 There are three implemented methods to perform asynchronous IO, with the hope of emulating the sort of IO you find on micro-controllers. The three methods are UDP and TCP sockets and POSIX message queues.
 
-Documentation can be found [here](https://alxhoff.github.io/FreeRTOS-Emulator/AsyncIO_8h.html)
+Documentation can be found [here](https://alxhoff.github.io/FreeRTOS-Emulator/AsyncIO_8h.html).
 
 ### TCP/UDP Sockets
 
