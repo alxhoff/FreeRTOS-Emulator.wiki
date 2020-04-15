@@ -1,5 +1,4 @@
-TODO: VIM
-
+![Vim usage screenshot](https://raw.githubusercontent.com/alxhoff/FreeRTOS-Emulator/master/.img/vim_usage.png)
 ## YouCompleteMe Integration
 
 This is not really related to the project but as I have left in the YCM symlinks and options in the CMake I may as well detail the YouCompleteMe Vim integration as it is applicable for other projects as well.

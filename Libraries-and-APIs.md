@@ -1,5 +1,7 @@
 Libraries are located in the `lib/` directory of this repository.
 
+Doxygen generated documentation can be found [here](https://alxhoff.github.io/FreeRTOS-Emulator/).
+
 The following libraries are coming with the emulator:
 
 - [**AsyncIO**](AsyncIO)
