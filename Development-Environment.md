@@ -3,4 +3,4 @@ TODO: Development Environment
 ## Detailed Explanations
 - [VSCode](VSCode)
 - [Eclipse IDE](Eclipse-IDE)
-- [VIM](VIM)
+- [VIM](VIM) (command line)
