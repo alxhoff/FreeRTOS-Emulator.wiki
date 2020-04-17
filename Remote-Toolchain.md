@@ -25,6 +25,8 @@ After you‘re done, shut down the system either with the VirtualBox controls or
   ```
 - To make use of the features provided by the pre-installed VirtualBox guest additions, you might have to install the *Oracle VM VirtualBox Extension Pack* on your computer, which can be downloaded here: https://www.virtualbox.org/wiki/Downloads
 
+Warning: As this toolchain relies on copying file via a SMB mount between the host and guest system, thing can get out-of-sync for random some reasons.
+
 ### Container-based approach
 To setup the toolchain on your OS, please follow the following instructions: **TODO**
 
