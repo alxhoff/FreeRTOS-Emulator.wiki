@@ -11,4 +11,4 @@ Currently there are two provided examples:
 TODO
 - Bad Performance?
 - Crashes?
-- FPS Handling? -> The `vSwapFrame` task contains an intentional bug making the refresh rate sort of non-realtime. You should fix this issue during the lab by an finding appropriate functions in the FreeRTOS Documentation.
+- FPS Handling? -> ~The `vSwapFrame` task contains an intentional bug making the refresh rate sort of non-realtime. You should fix this issue during the lab by an finding appropriate functions in the FreeRTOS Documentation.~

@@ -17,7 +17,7 @@ As they are very different to each other in terms of requirements and setup simp
 After you have selected the way you want to setup your toolchain, you may choose an environment to develop in during the lab (Code/Compile/Debug/VersionControl). Not every way is feasible depending on your prior choice but  do not feel compelled to stick with a single development style.
 
 - **Command line only (locally)**
-    - 100 % CMake/Makefile based
+    - 100% CMake/Makefile based
     - Run `cmake ..` in `build` directory, compile via `make`, run by executing `../bin/FreeRTOS_Emulator`
     - Using simple Text Editor like VIM, gEdit,...
     - *Feasible for:* Toolchain 1 & 2
