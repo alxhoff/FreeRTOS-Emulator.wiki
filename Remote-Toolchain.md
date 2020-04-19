@@ -165,7 +165,7 @@ make down      # Internal, Removes the container
 ## Typical Problems:
 In the future workarounds and fixes for typically issues with the remote development setup should be listed here.
 - IP Configuration
-- SMB Share (not ___?)
+- SMB Share broken
 - SSH Connection 
 - Screen Resolution
 - Debugging
@@ -175,6 +175,6 @@ In the future workarounds and fixes for typically issues with the remote develop
 - Hanging Session
 - Keyboard Layout
 - Files not in Sync, Docker Building an old project: `make down; make`
-- Many Containers running -> Bad performance: Shut down containers
+- Many Containers running -> Bad performance
 - Docker not running!
 - ...
