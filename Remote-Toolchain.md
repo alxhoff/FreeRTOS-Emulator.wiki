@@ -44,10 +44,88 @@ Do not forget to run `cmake -DTOOLCHAIN=vm ..` from the `build` directory before
 
 **WARNING:** To enable the use of Docker on Windows hosts, you have to perform major changes, which will very likely break other virtualization software (like VirtualBox). Due to this reason, it is only recommended on MacOS. Using is on Linux installations should be trivial, but just use the local toolchain, if possible?
 
-To setup the toolchain on your OS, please follow the instructions: **TODO**
-- **Windows:**
-- **MacOS:**
-- **Linux:**
+The approach for the emulator is based on Docker-Desktop and X11 which is heavily OS-dependent. To make the usage more generic a Makefile (See `docker/Makefile`) is available. The the folowing sections the initial required steps for setting up the development environment
+
+Assuming you have Git installed on you computer, run the following in any shell you like to check out the Emulator branch of this repository.
+
+```bash
+git clone https://github.com/PhilippvK/FreeRTOS-Emulator.git
+cd FreeRTOS-Emulator
+git checkout emulator
+git submodule update --init --recursive
+cd docker # Main working directory for Emulator tasks
+```
+
+To setup the toolchain on your OS, please follow the instructions:
+
+#### Debian/Ubuntu
+
+Should be quite straightforward as an X Window Server is installed by default.
+
+- Install Docker-Engine (https://docs.docker.com/install/linux/docker-ce/ubuntu/) and Docker Compose (https://docs.docker.com/compose/install/) by following the instructions
+- This should be it.
+
+> :warning: **Keep in mind: The authorization for the X11 Connection is implemented in a quite insecure way, which should normally not be a problem but can be improved at a later point**
+
+#### Windows
+
+The initial setup is a little setup as docker commands have to be run in a Powershell Environment while the GNU Make utility requires UNIX-like tools.
+
+- Download & Install MSYS2 (https://www.msys2.org, 64 bit version)
+- Update `PATH` to include MinGW executables (Change `C:\msys64\` if you have chosen different installation directory)
+```powershell
+[Environment]::SetEnvironmentVariable("PATH", "$ENV:PATH;c:\msys64\usr\bin", "USER")
+$env:Path = [System.Environment]::GetEnvironmentVariable("Path","Machine") + ";" + [System.Environment]::GetEnvironmentVariable("Path","User")
+```
+- Install Docker-Desktop (https://hub.docker.com/editions/community/docker-ce-desktop-windows)
+- Enable Hyper-V Feature in Windows
+Open Powershell with Admin Privileges and run:
+```powershell
+Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Hyper-V -All
+```
+- Reboot the Computer
+- Install VcXsrv Windows X Server (VcXsrv Windows X Server)
+- Start `XLaunch` and configure it using the default until you get to Extra Settings where you have to ensure, that "disable access control" is checked. Save the Configurating. The X Window Server should be running now. (Make sure, that software like `Xming` (OLD) is NOT running in parallel)
+- The Configuration file (`C:\Users\USERNAME\AppData\Roaming\Xming\config.xlaunch`) should look similar to this:
+```xml
+<?xml version="1.0"?>
+<XLaunch xmlns="http://www.straightrunning.com/XmingNotes" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.straightrunning.com/XmingNotes XLaunch.xsd" WindowMode="MultiWindow" ClientMode="NoClient" Display="0" Clipboard="true" NoAccessControl="true"/>
+```
+You can also use PowerShell to pass the Configuration when Starting XLaunch:
+```powershell
+C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Xming> .\XLaunch.lnk -run $env:APPDATA\config.xlaunch
+```
+- This should be it (Do not forget to start XLaunch before trying to run the Emulator!)
+
+#### MacOS
+
+Using a Homebrew-based development environment, things are getting much easier. Please follow these steps (Run the command in the Terminal Application):
+
+- Get Homebrew
+```bash
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
+- Install GNU Command Line Tools
+```bash
+brew install coreutils
+brew install make
+```
+- Make sure Git is installed (f.e. via Homebrew)
+- Install XQuartz X11 Server
+```bash
+brew cask install xquartz
+```
+- Enable OpenGL Support as Administrator (Do not forget to reboot afterwards) 
+```bash
+sudo defaults write org.macosforge.xquartz.X11 enable_iglx -bool true
+sudo reboot
+```
+- Try out the Emulator using the `make` targets explained below!
+
+### Remarks
+
+- Be aware of the fact, that the docker container used for the Emulation will not stop running automatically. Make sure to stop it using `make down` or respectively `docker stop/kill/...`
+- Anything related to Audio/Sound will not work as X11 Forwarding does not implement such feature
 
 Do not forget to run `cmake -DTOOLCHAIN=docker ..` from the `build` directory before getting into development.
 
