@@ -1,10 +1,8 @@
-## Introduction
-
-TODO: ?
+This page should help you getting started with Microsofts VSCode IDE.
 
 ## Prerequisites
 
-TODO: Install! 
+Please make install the VSCode IDE on your computer like explained here: https://code.visualstudio.com/docs/setup/setup-overview
 
 ## Initialization of project files
 
@@ -14,15 +12,30 @@ TODO: `cmake -DTOOLCHAIN=local/vm/remote -DUSE_IDE=vscode ..` `build`
 
 ### General
 
-TODO: ?
+Check out the following sites to learn about the IDE itself:
+- https://code.visualstudio.com/docs/getstarted/userinterface
+- https://code.visualstudio.com/docs/getstarted/keybindings
+- https://code.visualstudio.com/docs/getstarted/tips-and-tricks
 
 #### First Steps
 
-TODO: Install Extensions, Open Folder, Structure, Screenshots
+1. Open VSCode
+2. Dismiss the Welcome Screen
+3. In menu `File->Open` navigate to four clone of this repository (FreeRTOS-Emulator)
+4. Install the recommended extensions, if this popup appears:
+
+    <img src="https://raw.githubusercontent.com/alxhoff/FreeRTOS-Emulator/master/.img/vscode_extensions.png" alt="Screenshot 1" width=400>
+5. Open the Source files you want to edit
 
 #### Shortcuts
 
-TODO: Link to Cheatsheet, Differences between OSes
+For a full list of keybindings see: https://code.visualstudio.com/docs/getstarted/keybindings
+
+The following ones are the most important:
+- **F1**: Open Comand Palette (you can trigger almost every action from here)
+- **F5**: Start Debugging session
+- **CTRL/CMD+SHIFT+B**: Run Build Task
+- **CTRL+SPACE**: Auto Completion
 
 ### Local Toolchain related
 
