@@ -6,7 +6,7 @@ Please make install the VSCode IDE on your computer like explained here: https:/
 
 ## Initialization of project files
 
-TODO: `cmake -DTOOLCHAIN=local/vm/remote -DUSE_IDE=vscode ..` `build`
+For configuring VSCode, it is essential to execute `cmake -DTOOLCHAIN=local/vm/remote -DUSE_IDE=vscode ..` from within the `build` directory. If you omit the TOOLCHAIN parameter, a local toolchain will be generated. 
 
 ## Usage
 
@@ -37,15 +37,28 @@ The following ones are the most important:
 - **CTRL/CMD+SHIFT+B**: Run Build Task
 - **CTRL+SPACE**: Auto Completion
 
+#### Tasks
+
+You can trigger a task by
+- Click `Tasks->Run Task...`
+- Press **F1** and enter `?TODO?`
+
+If the list of tasks is empty, you have not setup the project files correctly. Please run CMake with the appropriate parameters, first.
+
 ### Local Toolchain related
+
+TODO
 
 #### Tasks
 
-TODO
-
+The available tasks are just mapping to the respective Makefile targets:
+- `TODO`
 #### Debugging
 
-TODO
+Start a Debugging session by
+- Pressing **F5**
+- Pressing **F1** and enter `?TODO?`
+- Click `?TODO?`
 
 ### Remote Toolchain related
 
