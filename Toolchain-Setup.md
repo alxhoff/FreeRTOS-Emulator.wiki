@@ -22,7 +22,7 @@ After you have selected the way you want to setup your toolchain, you may choose
     - Using simple Text Editor like VIM, gEdit,...
     - *Feasible for:* Toolchain 1 & 2
 - **IDE based option (locally)**
-    - [VSCode(VSCode)] recommended (Eclipse supported yet)
+    - [VSCode](VSCode) recommended (Eclipse supported yet)
     - Development/Compile/Run... on by using VSCode tasks in Linux distribution (native or inside VirtualBox)
     - *Feasible for:* Toolchain 1 & 2
 - **VM based Option** (remote, with/without IDE)
