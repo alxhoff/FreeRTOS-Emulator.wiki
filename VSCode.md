@@ -21,7 +21,7 @@ Check out the following sites to learn about the IDE itself:
 
 1. Open VSCode
 2. Dismiss the Welcome Screen
-3. In menu `File->Open` navigate to four clone of this repository (FreeRTOS-Emulator)
+3. In menu `File->Open (Folder)` navigate to four clone of this repository (FreeRTOS-Emulator)
 4. Install the recommended extensions, if this popup appears:
 
     <img src="https://raw.githubusercontent.com/alxhoff/FreeRTOS-Emulator/master/.img/vscode_extensions.png" alt="Screenshot 1" width=400>
@@ -40,37 +40,64 @@ The following ones are the most important:
 #### Tasks
 
 You can trigger a task by
-- Click `Tasks->Run Task...`
-- Press **F1** and enter `?TODO?`
+- Clicking `Terminal->Run Task...`
+- or press **F1** and enter `Tasks: Run Task`
+
+The default build task compiles and runs the project and can be started using
+- the **CTRL/CMD+SHIFT+B** shortcut,
+- clicking `Terminal->Run Build Task...`
+- or press **F1** and enter `Tasks: Run Build Task`
 
 If the list of tasks is empty, you have not setup the project files correctly. Please run CMake with the appropriate parameters, first.
 
+#### Debugging
+
+Initiate the start of a debugging session by
+- Pressing **F5**,
+- clicking `Run->Start Debugging`
+- or press **F1** and enter `Debug: Start Debugging`
+
 ### Local Toolchain related
 
-TODO
+Use the IDE like it is intended to be used. No remote connection hacks required.
 
 #### Tasks
 
-The available tasks are just mapping to the respective Makefile targets:
-- `TODO`
+The available tasks are just mapping to the respective `build/Makefile` targets:
+- `Clean Project`
+- `Compile Emulator`
+- `Debug using GDB`
+
+Extra Tasks:
+- `Kill Running Emulator/Debugging Session`
+- `Rebuild CMake Configuration`
+- `Run Emulator`
+
+
 #### Debugging
 
-Start a Debugging session by
-- Pressing **F5**
-- Pressing **F1** and enter `?TODO?`
-- Click `?TODO?`
+Should work without restrictions for local toolchains. Change to the *OUTPUT* tab to inspect the command line output or use the *DEBUG CONSOLE* to send custom GDB commands.
 
 ### Remote Toolchain related
 
-TODO
+First, you have to make sure, that you run CMake passing the approach used for remote development, e.g. `cmake -DTOOLCHAIN=remote -DUSE_IDE=vscode ..` or `cmake -DTOOLCHAIN=docker -DUSE_IDE=vscode ..`.
 
 #### Tasks
 
-TODO
+The available tasks are just mapping to the respective `remote/Makefile` or `docker/Makefile` targets. Here are the essential ones:
+
+- `SSH: Connect to Shell` or `Docker: Connect to Shell`
+- `SSH: Compile in VM` or `Docker: Compile in Container`
+- `SSH: Run Emulator` or `Docker: Run Emulator`
+- `SSH: Debug inside VM using GDB (with TUI)` or `Docker: Debug inside Container using GDB`
+- `SSH: Kill Running Emulator/Debugging Session` or `Docker: Kill Running Emulator/Debugging Session`
+- `SSH: Rebuild CMake Configuration` or `Docker: Rebuild CMake Configuration`
+- `SSH: Clean inside VM` or `Docker: Clean inside Container`
+- `Docker: Reload Container`
 
 #### Debugging
 
-TODO
+Unfortunately restrictions exists due to the remote connection. First, starting the season is much slower. Also the Command Line output of the program can not be inspected, so you have to rely on the GDB features to inspect variables or use the screen.
 
 #### Caveats using VSCode for Remote Development
 While this approaches allow you to development in your normal system (f.e. Windows OS) with few slowdowns when editing files and navigating though the project, The performance when building and running the emulator isn’t that great due to the overheads of the remote development setup.
