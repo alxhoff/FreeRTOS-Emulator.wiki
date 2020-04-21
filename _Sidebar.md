@@ -11,6 +11,7 @@
 4. [Example Projects](Example-Projects)
     - [Demo](Demo)
     - [Pong Game](Pong-Game)
+    - [Minimal Demo](Minimal-Demo)
 5. [Libraries and APIs](Libraries-and-APIs)
     - [AsyncIO](AsyncIO)
     - [FreeRTOS Kernel](FreeRTOS-Kernel)
