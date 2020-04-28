@@ -65,4 +65,4 @@ Please make sure to insert the File path notes before! To make the script execut
 
 This should be it. If there are any issues, please report them f.e. by opening an issue.
 
-**Hint:** To tune your performances depending on your hardware, you might want to adjust the amount out RAM (`-m`) and the number of CPU cores used by QEMU `-smp`!
+**Hint:** To tune your performances depending on your hardware, you might want to adjust the amount out RAM (`-m`) and the number of CPU cores used by QEMU (`-smp`)!
