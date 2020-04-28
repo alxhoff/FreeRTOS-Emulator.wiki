@@ -1,5 +1,3 @@
-**WARNING: Work in Progress!** ⚠️
-
 Unfortunately there is some bug in Virtualbox for OSX causing the Emulator running in the Lubuntu Image to miss almost everything Mouse and Keyboard event, as you probably have noticed if you are using an Apple device.
 
 I would like to recommend 2 alternatives to VirtualBox which should solve this Issue for you. While one approach is a paid application, the recommended tool is completely free, but does come with a few restrictions compared to the fully supported Virtualbox toolchain.
