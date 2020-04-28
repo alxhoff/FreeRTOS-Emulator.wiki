@@ -6,7 +6,7 @@ Please be aware of the fact, you should be able to use those alternatives on Win
 
 ## VMWare Fusion
 
-First, you will have to Download the Application from `https://my.vmware.com/en/web/vmware/info/slug/desktop_end_user_computing/vmware_fusion/11_0` and install it as usual. You will be presented with the option to buy the tool or starting a 30 days free trial period.
+First, you will have to Download the Application from https://my.vmware.com/en/web/vmware/info/slug/desktop_end_user_computing/vmware_fusion/11_0 and install it as usual. You will be presented with the option to buy the tool or starting a 30 days free trial period.
 
 After the installation is done, convert your VirtualBox Image to a format compatible to VMWare. To do so, Open the Menu `File->Export Appliance` from VirtualBox with the VM (named `FreeRTOS_Sim`) selected and choose `Open Virtualization Format 1.0` (OVA) as output format. Save the file to an arbitrary location (you can remember).
 
