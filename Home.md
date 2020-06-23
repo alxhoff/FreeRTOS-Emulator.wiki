@@ -7,4 +7,5 @@ Welcome to the FreeRTOS-Emulator Wiki pages!
 3. [Development Environment](Development-Environment)
 4. [Example Projects](Example-Projects)
 5. [Libraries and APIs](Libraries-and-APIs)
-6. [FAQ](FAQ)
+6. [Opponents](Opponents)
+7. [FAQ](FAQ)
