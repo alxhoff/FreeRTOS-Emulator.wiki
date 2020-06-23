@@ -18,4 +18,5 @@
     - [FreeRTOS Kernel](FreeRTOS-Kernel)
     - [Gfx](Gfx)
     - [Trace](Trace)
-6. [FAQ](FAQ)
+6. [Opponents](Opponents)
+7. [FAQ](FAQ)
