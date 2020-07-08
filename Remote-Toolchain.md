@@ -4,7 +4,7 @@
 
 ### VM-based approach 
 
-**WARNING:** You can not use this approach on Windows and Linux systems, yet! Please use a different toolchain if possible. MacOS support is worth a try, if the experience of developing inside the VM is very miserable. (However, the Docker-based solution is recommended in this case)
+**WARNING:** MacOS support is worth a try, if the experience of developing inside the VM is very miserable. (However, the Docker-based solution is recommended in this case)
 
 As a prerequisite you have to install VirtualBox which is a virtualization tool and can be downloaded here (or via `apt-get` on Debian based systems): https://www.virtualbox.org/wiki/Downloads
 
