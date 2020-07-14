@@ -54,7 +54,7 @@ Commands are literary short strings send via an UDP socket to a given port (`123
 
 **Game -> Opponent:**
 
-* `+num`/`-num`: A signed `+`/`-` difference (delta value) in pixels between the two objects on the screen with a leading. Replace `num` by an `unsigned int`. (Pong: `num=paddle_y-ball_y`, SpaceInvaders: `num=enemy_x-player_x`)
+* `+num`/`-num`: A signed `+`/`-` difference (delta value) in pixels between the two objects on the screen with a leading. Replace `num` by an `unsigned int`. (Pong: `num=paddle_y-ball_y`, SpaceInvaders: `num=player_x-enemy_x`)
 * `PAUSE`/`RESUME`: Pause/Resume the sending of responses from the AI binary
 * `D1`/`D2`/`D3`: Sets the difficulty level of the AI, with 3 (`D3`) being the hardest (more or less impossible to win).
 
