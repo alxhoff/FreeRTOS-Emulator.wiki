@@ -1,6 +1,7 @@
 1. [Introduction](Introduction)
     - [Context](Context)
     - [VirtualBox Image](VirtualBox-Image)
+        - [Typical Problems](VM-Problems)
         - [Workarounds for MacOS](Workarounds-for-MacOS)
 2. [Toolchain Setup](Toolchain-Setup)
     - [Local Toolchain](Local-Toolchain)
